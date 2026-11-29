@@ -1,0 +1,30 @@
+{
+  "name": "atwork",
+  "displayName": "Atwork",
+  "version": "1.0.0",
+  "description": "Work with your Atwork sheets, tasks and pages: status updates, project plans, pipeline reviews and new workspaces built from a description.",
+  "author": {
+    "name": "Atwork",
+    "email": "support@atwork.so"
+  },
+  "homepage": "https://atwork.so/mcp",
+  "repository": "https://github.com/atwork-so/atwork-ai-plugin",
+  "license": "MIT",
+  "logo": ".claude-plugin/icon.png",
+  "keywords": [
+    "atwork",
+    "tasks",
+    "project management",
+    "crm",
+    "workspace",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "atwork",
+    "tasks",
+    "mcp",
+    "productivity"
+  ],
+  "mcpServers": "./.mcp.json"
+}
