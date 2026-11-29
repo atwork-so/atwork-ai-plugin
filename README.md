@@ -35,6 +35,12 @@ agree. Rows created in one step can be removed in one step.
   Atwork connector from the plugin's Connectors tab.
 - **Claude Code:** run `/plugin directory` and choose Atwork. A plugin added on claude.ai also appears in
   Claude Code.
+- **Claude Code (from GitHub):** `/plugin marketplace add atwork-so/atwork-ai-plugin`, then
+  `/plugin install atwork@atwork`.
+- **Cursor:** this repo is also a Cursor plugin (`.cursor-plugin/plugin.json`). Or add the server under
+  Settings > MCP with the URL `https://mcp.atwork.so/mcp`, and sign in when Cursor asks.
+- **Any other MCP client:** add `https://mcp.atwork.so/mcp` as a remote (streamable HTTP) server. It signs in
+  with OAuth, so there is no key to paste.
 
 ## Requirements
 

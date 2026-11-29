@@ -1,0 +1,10 @@
+{
+  "name": "atwork",
+  "version": "1.0.0",
+  "description": "Work with your Atwork sheets, tasks and pages: status updates, project plans, pipeline reviews and new workspaces built from a description.",
+  "mcpServers": {
+    "atwork": {
+      "httpUrl": "https://mcp.atwork.so/mcp"
+    }
+  }
+}

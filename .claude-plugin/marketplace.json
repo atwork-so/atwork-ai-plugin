@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "atwork",
+  "description": "Atwork's plugin for Claude: skills and the Atwork MCP connector for sheets, tasks and pages.",
+  "owner": {
+    "name": "Atwork",
+    "email": "support@atwork.so",
+    "url": "https://atwork.so"
+  },
+  "plugins": [
+    {
+      "name": "atwork",
+      "source": "./",
+      "description": "Work with your Atwork sheets, tasks and pages from Claude: status updates, project plans, pipeline reviews and new workspaces built from a description.",
+      "category": "productivity",
+      "tags": [
+        "productivity",
+        "project-management",
+        "tasks",
+        "crm",
+        "mcp"
+      ]
+    }
+  ]
+}
