@@ -1,7 +1,7 @@
 {
   "name": "atwork",
   "displayName": "Atwork",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Work with your Atwork sheets, tasks and pages from Claude: status updates, project plans, pipeline reviews and new workspaces built from a description.",
   "author": {
     "name": "Atwork",
